@@ -22,7 +22,7 @@
 
 
 
-# ▶  ੭  𝐴𝑏𝑜𝑢𝑡 𝑚𝑒  ও
+# ▸  ੭  𝐴𝑏𝑜𝑢𝑡 𝑚𝑒  ও 
 
 - still in wip.
 - <img width="736" height="552" alt="1000022186" src="https://github.com/user-attachments/assets/2f9ffa63-e42e-4fb0-9535-53e260739c28" />
