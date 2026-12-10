@@ -18,6 +18,8 @@
 
 
  # ▸  ੭  𝐴𝑏𝑜𝑢𝑡 𝑚𝑒  ও 
+ <img width="539" height="487" alt="1000022261" src="https://github.com/user-attachments/assets/e4d1f166-cb94-4ee2-84de-0d6d272c8891" />
+
 
 - 𝘊𝘢𝘭𝘭 𝘮𝘦 𝘒𝘰𝘪, 𝘊𝘺𝘯𝘵𝘩𝘪𝘢 𝘰𝘳 𝘊𝘪𝘯𝘥𝘺!
 - 22/03 ꨄ 🎐
@@ -93,4 +95,7 @@
   - Ari
   - Max
   - Nur
+ 
+  <img width="736" height="323" alt="1000022257" src="https://github.com/user-attachments/assets/6837a62f-5cfc-4288-82f2-63bb083a450c" />
+
 
