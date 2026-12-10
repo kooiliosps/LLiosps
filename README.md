@@ -1,7 +1,7 @@
 <img width="736" height="414" alt="1000021681" src="https://github.com/user-attachments/assets/f7aa4ec0-1c87-4f94-a85e-66f5d7bb6b02" />
 
 
-# GENERAL 
+ # GENERAL 
 
 - Everyone is welcome to C+H ( dont be weird. ) !       
 
@@ -17,7 +17,7 @@
 
 
 
-# ▸  ੭  𝐴𝑏𝑜𝑢𝑡 𝑚𝑒  ও 
+ # ▸  ੭  𝐴𝑏𝑜𝑢𝑡 𝑚𝑒  ও 
 
 - 𝘊𝘢𝘭𝘭 𝘮𝘦 𝘒𝘰𝘪, 𝘊𝘺𝘯𝘵𝘩𝘪𝘢 𝘰𝘳 𝘊𝘪𝘯𝘥𝘺!
 - 22/03 ꨄ 🎐
@@ -36,13 +36,35 @@
 
   ────୨ৎ────
 
+- Kindly respect Boundaries or Limits of your actions before spreading it (unless friends). I often easily get uncomfortable with stuff that arent appropriate if WE'RE not friends/close.
+ 
+  ────୨ৎ────
+
+- DNI : Boundary breaker, Oversensitive people, Toxic actions.
+
+  ────୨ৎ────
+
 - 𝘋𝘦𝘮𝘪𝘨𝘪𝘳𝘭, 𝘭𝘪𝘵𝘩𝘳𝘰𝘮𝘢𝘯𝘵𝘪𝘤 . / 𝘈𝘳𝘰𝘮𝘢𝘯𝘵𝘪𝘤 ?.
 
-    ( ǫᴜᴇsᴛɪᴏɴɪɴɢ sʏs )
+( ǫᴜᴇsᴛɪᴏɴɪɴɢ sʏs )
   
   .. ʚ ୧
   
   8ᴡ9,  sᴏ/sx 398
+
+  ────୨ৎ────
+
+  # Socials ! >
+
+  Tiktok : @. > ( Rarely using and also not comfortable giving my user! (sorry.)
+  
+  Twitter : @. > kooiliosps
+  
+  Pinterest : @. > kooliosps
+  
+  Discord : @. > kooiliosps
+  
+  Roblox : @. > KoiFishyl
 
 ⋆. 𐙚 ˚
 
