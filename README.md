@@ -61,6 +61,8 @@
   Tiktok : @. > ( Rarely using and also not comfortable giving my user! (sorry.)
   
   Twitter : @. > kooiliosps
+
+  Discord : @. > kooiliosps
   
   Pinterest : @. > kooliosps
   
