@@ -64,8 +64,6 @@
   
   Pinterest : @. > kooliosps
   
-  Discord : @. > kooiliosps
-  
   Roblox : @. > KoiFishyl
 
 ⋆. 𐙚 ˚
