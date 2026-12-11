@@ -1,4 +1,4 @@
-<img width="736" height="414" alt="1000021681" src="https://github.com/user-attachments/assets/f7aa4ec0-1c87-4f94-a85e-66f5d7bb6b02" />
+ # <img width="736" height="414" alt="1000021681" src="https://github.com/user-attachments/assets/f7aa4ec0-1c87-4f94-a85e-66f5d7bb6b02" />
 
 
  # GENERAL 
@@ -12,13 +12,13 @@
 - IWEC /   ))  DNC ( ⚠ DO NOT COVER / COPY ) ! Ask for inspo
 
 
-<img width="639" height="213" alt="1000022263" src="https://github.com/user-attachments/assets/0d710c73-6ce3-4206-a21b-bfce55687641" />
+ # <img width="639" height="213" alt="1000022263" src="https://github.com/user-attachments/assets/0d710c73-6ce3-4206-a21b-bfce55687641" />
 
 
 
 
  # ▸  ੭  𝐴𝑏𝑜𝑢𝑡 𝑚𝑒  ও 
- <img width="539" height="487" alt="1000022261" src="https://github.com/user-attachments/assets/e4d1f166-cb94-4ee2-84de-0d6d272c8891" />
+ #  <img width="539" height="487" alt="1000022261" src="https://github.com/user-attachments/assets/e4d1f166-cb94-4ee2-84de-0d6d272c8891" />
 
 
 - 𝘊𝘢𝘭𝘭 𝘮𝘦 𝘒𝘰𝘪, 𝘊𝘺𝘯𝘵𝘩𝘪𝘢 𝘰𝘳 𝘊𝘪𝘯𝘥𝘺!
@@ -75,7 +75,7 @@
    
    𝐵𝑖𝑔𝑔𝑒𝑠𝑡 𝐺𝑒𝑜𝑟𝑔𝑒 𝐻𝑎𝑟𝑟𝑖𝑠𝑜𝑛 #1 𝐹𝑎𝑛/𝐺𝑙𝑎𝑧𝑒𝑟
 
-  <img width="736" height="152" alt="1000022232" src="https://github.com/user-attachments/assets/f922af14-6bbb-46c3-95d0-fbf1ea2b3ece" />
+ # <img width="736" height="152" alt="1000022232" src="https://github.com/user-attachments/assets/f922af14-6bbb-46c3-95d0-fbf1ea2b3ece" />
 
 
 I love George Harrison so much he means so much to me <3
@@ -97,7 +97,7 @@ I love George Harrison so much he means so much to me <3
   - Ari
   - Max
   - Nur
- 
-  <img width="736" height="323" alt="1000022257" src="https://github.com/user-attachments/assets/6837a62f-5cfc-4288-82f2-63bb083a450c" />
+
+ # <img width="736" height="323" alt="1000022257" src="https://github.com/user-attachments/assets/6837a62f-5cfc-4288-82f2-63bb083a450c" />
 
 
