@@ -9,7 +9,7 @@
 
 - Idle or afk ( SV, C+HUF, W2I ) 
 
-- IWC /   ))  DNC ( ⚠ DO NOT COVER / COPY ) ! Ask for inspo
+- IWEC /   ))  DNC ( ⚠ DO NOT COVER / COPY ) ! Ask for inspo
 
 
 <img width="639" height="213" alt="1000022263" src="https://github.com/user-attachments/assets/0d710c73-6ce3-4206-a21b-bfce55687641" />
