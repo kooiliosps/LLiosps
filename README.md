@@ -1,7 +1,7 @@
  # <img width="736" height="414" alt="1000021681" src="https://github.com/user-attachments/assets/f7aa4ec0-1c87-4f94-a85e-66f5d7bb6b02" />
 
 
- # GENERAL 
+ # ⇣
 
 - Everyone is welcome to C+H ( dont be weird. ) !       
 
